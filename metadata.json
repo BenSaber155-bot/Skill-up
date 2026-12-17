@@ -1,0 +1,6 @@
+{
+  "name": "Read to Speak",
+  "description": "Bilingual English-Arabic learning platform built around the Input First, Output Second methodology (levels A2 to C1).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
